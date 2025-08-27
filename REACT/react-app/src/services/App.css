@@ -1,1 +1,24 @@
+/* Reset básico */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+
+
+/* Contenedor raíz de la app: columna, ocupa toda la pantalla */
+.App {
+  min-height: 100vh;        /* cubrir la ventana */
+  display: flex;
+  flex-direction: column;
+  background-color: #3b3630;
+  background-size: 30px 30px;
+  background-position: -5px -5px
+}
+
+/* Contenido principal que crece y empuja el footer hacia abajo */
+.app-content {
+  flex: 1 1 auto;           /* ocupa el espacio restante */
+  padding: 1rem;            /* separación interior (ajusta según diseño) */
+  /* Si tu menú es fixed y tiene altura, puedes compensar:
+     padding-top: var(--menu-height, 0);
+     Y en Menu.css definir --menu-height: 64px; */
+}
 

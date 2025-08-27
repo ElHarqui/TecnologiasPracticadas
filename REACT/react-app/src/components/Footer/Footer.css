@@ -1,8 +1,10 @@
 .footer {
-  background: #f5f5f5;      /* Color de fondo claro */
+  background: #3c08d8
+
+;      /* Color de fondo claro */
   padding: 1em 0;           /* Espaciado vertical */
   text-align: center;       /* Centra el contenido */
-  border-top: 1px solid #d11010; /* Línea superior roja */
+  border-top: 1px solid #d83c08; /* Línea superior roja */
   margin-top: 2em;          /* Espacio superior */
   
 }

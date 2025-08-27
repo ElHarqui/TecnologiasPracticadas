@@ -1,5 +1,5 @@
 import React, { useMemo } from "react";
-import DibujoCard from "@components/DibujoCard";
+import DibujoCard from "../../components/DibujoCard";
 import "./dibujos.css";
 
 // importa todas las imágenes de las subcarpetas de assets/dibujos

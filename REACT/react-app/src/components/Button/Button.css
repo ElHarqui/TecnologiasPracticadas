@@ -1,0 +1,80 @@
+/* Base shared para todos los botones */
+.btn {
+  font: inherit;
+  display: inline-block;
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+/* Variante "magia" (tomada de Card.css .btn.btn-magia) */
+.btn-magia{
+  background-image: linear-gradient(to right, #39ed15 0%, #89216b 51%, #200cdb 100%);
+  margin: 10px ;
+  padding: 15px 45px;
+  text-align: center;
+  font-size: 16px;
+  background-size: 200% auto;
+  color: rgb(247, 247, 247);
+  font-weight: bold;
+  box-shadow: 6px 6px 12px #1f1c19, -6px -6px 12px #575047;
+  border-radius: 1em;
+  border: 1px solid #eee;
+  display: inline-block;
+}
+
+/* hover / focus for magia */
+.btn-magia:focus,
+.btn-magia:hover
+ {
+  background-position: right center;
+  border: 1px solid #11d295;
+  color: #11d295;
+  text-decoration: none;
+}
+.btn--magia:active,
+.btn.btn-magia:active {
+  color: #0ce03a;
+  box-shadow: inset 4px 4px 12px #7919e0, inset -4px -4px 12px #f23de0;
+}
+
+/* Estilos para botones del menú (antes en Menu.css .menu-list button) */
+/* Mantengo selector compatible: .menu-list button + clase variante btn--menu */
+.menu-button,
+.btn--menu,
+.menu-list button {
+  background: linear-gradient(225deg, #e74009, #c23607);
+  min-width: 10em;
+  border: none;
+  padding: 0.5em 1.2em;
+  border-radius: 0.4em;
+  font-size: 1em;
+  cursor: pointer;
+  color: #ffffff;
+  box-shadow: -6px 6px 10px #1f0470, 6px -6px 10px #590cff;
+}
+
+/* hover/active menú */
+.menu-list button:hover,
+.btn--menu:hover,
+.menu-button:hover {
+  /* preserve width behavior */
+}
+.menu-list button:active,
+.btn--menu:active,
+.menu-button:active {
+  background: #d83c08;
+  box-shadow: inset -4px 4px 12px #701f04, inset 4px -4px 12px #ff590c;
+}
+
+/* Utility: small variant if needed */
+.btn--small { padding: 6px 10px; font-size: 0.9rem; }
+
+/* Accessibility focus outline */
+.btn:focus { outline: 3px solid rgba(17,210,149,0.22); outline-offset: 2px; }

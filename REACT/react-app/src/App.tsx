@@ -52,15 +52,22 @@ function startTour() {
 function App() {
   return (
     <>
-      <PrincipalMenu />
-      <button onClick={startTour}>Mostrar Tour</button>
-      <Routes>
-        <Route path="/" element={<Inicio />} />
-        <Route path="/galeria" element={<Dibujos />} />
-        <Route path="/proyectos" element={<Proyectos />} />
-        <Route path="/acerca-de-mi" element={<Inicio />} />
-      </Routes>
-      <Footer />
+      <div className="App">
+        <PrincipalMenu />
+        <button onClick={startTour}>Mostrar Tour</button>
+
+        {/* main content ocupa el espacio disponible */}
+        <main className="app-content">
+          <Routes>
+            <Route path="/" element={<Inicio />} />
+            <Route path="/galeria" element={<Dibujos />} />
+            <Route path="/proyectos" element={<Proyectos />} />
+            <Route path="/acerca-de-mi" element={<Inicio />} />
+          </Routes>
+        </main>
+
+        <Footer />
+      </div>
     </>
   );
 }
